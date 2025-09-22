@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Aarav Mehta",
+      "email": "aarav@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Neha Kapoor",
+      "email": "neha@example.com",
+      "role": "editor"
+    },
+    {
+      "id": "3",
+      "name": "Ravi Singh",
+      "email": "ravi@example.com",
+      "role": "viewer"
+    },
+    {
+      "id": "4",
+      "name": "Raj Singh",
+      "email": "raj@example.com",
+      "role": "cricketer"
+    },
+    {
+      "id": "5",
+      "name": "Raju maan",
+      "email": "rajumaan@example.com",
+      "role": "baller"
+    }
+  ]
+}
